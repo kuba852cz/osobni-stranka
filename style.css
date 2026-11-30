@@ -181,7 +181,42 @@ body{
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --card-bg: #ffffff;
+    --text: #000000;
+    --text-muted: #1f2937;
+    --link: #003399;
+    --border: #000000;
+    --accent: #003399;
+    --shadow: none;
+  }
+
+  .card,
+  .site-header nav a,
+  #dovednosti th,
+  #dovednosti td {
+    border-width: 2px;
+  }
+
+  main a,
+  footer a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --card-bg: #000000;
+    --text: #ffffff;
+    --text-muted: #e2e8f0;
+    --link: #7dd3fc;
+    --border: #ffffff;
+    --accent: #7dd3fc;
+    --shadow: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
