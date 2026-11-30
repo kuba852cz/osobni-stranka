@@ -246,7 +246,23 @@ body{
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  .site-header nav a,
+  #dovednosti th,
+  #dovednosti td {
+    border: 2px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  main a,
+  footer a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
 }
 
 
