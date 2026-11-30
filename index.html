@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <title>Jakub Kubíček – osobní stránka</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -28,7 +27,7 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <img src="img\profile-picture.jpg" alt="Fotografie Jakuba Kubíčka" width="300" height="300">
+      <img src="img/profile-picture.jpg" alt="Fotografie Jakuba Kubíčka" width="300" height="300">
       <p>Studuji na Střední průmyslové škole elektrotechnické v Ječné ulici a zajímám se o vývoj webových aplikací a moderní technologie. 
         Ve volném čase rád travím čas se svými přáteli nebo se věnuji svým koníčkům jako je například box.</p>
     </section>
@@ -37,14 +36,14 @@
       <h2 id="projekty-nadpis">Projekty</h2>
       <article class="card">
         <h3>RPG-game-4.0</h3>
-        <img src="img\rpg-game-4.0-logo.jpg" alt="Rozhraní textové RPG hry se záznamem tahového souboje, efektem otravy, útoky a léčením" width="600" height="400">
+        <img src="img/rpg-game-4.0-logo.jpg" alt="Rozhraní textové RPG hry se záznamem tahového souboje, efektem otravy, útoky a léčením" width="600" height="400">
         <p>Jednoduchá textová hra ve stylu RPG soubojů.</p>
         <a href="https://github.com/kuba852cz/RPG-game-4.0">Odkaz na hru a veškerou dokumentaci</a>
       </article>
 
       <article class="card">
         <h3>Late for Glory</h3>
-        <img src="img\late-for-glory-logo.jpg" alt="Rozhraní textové příběhové hry Late for Glory se seznamem úkolů a volbami děje" width="600" height="400">
+        <img src="img/late-for-glory-logo.jpg" alt="Rozhraní textové příběhové hry Late for Glory se seznamem úkolů a volbami děje" width="600" height="400">
         <p>Textová adventura zaměřená na příběh a logiku.</p>
         <a href="https://github.com/kuba852cz/Late-for-Glory">Odkaz na hru a veškerou dokumentaci</a>
       </article>
@@ -59,7 +58,8 @@
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
-      <table>
+      <div class="table-wrapper" role="region" aria-label="Přehled technických dovedností" tabindex="0">
+        <table>
         <caption>Přehled technických dovedností a úrovně jejich znalosti</caption>
         <thead>
           <tr>
@@ -90,6 +90,8 @@
           </tr>
         </tbody>
       </table>
+      </div>
+      
     </section>
 
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
