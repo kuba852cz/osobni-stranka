@@ -229,7 +229,20 @@ body{
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --card-bg: #ffffff;
+  }
+
+  .card,
+  .site-header nav a {
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) and (prefers-color-scheme: dark) {
+  :root {
+    --card-bg: #1e293b;
+  }
 }
 
 @media (forced-colors: active) {
