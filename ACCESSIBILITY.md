@@ -19,6 +19,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | Neplatný zápis `.skip-link` a chyby v CSS (`overflow-x: none`, zatoulaný text) | Kontrola CSS a klávesnice | `7780c67` | 2.4.1 |
 | Stejný text odkazů *„Odkaz na hru a veškerou dokumentaci“* u všech projektů | Kontrola HTML | `730a10e` | 2.4.4 |
 | Chybějící `lang="en"` u názvů projektů a úprava `alt` textu | WAVE a audit WCAG | `77da747` | 3.1.2 / 1.1.1 |
+| Chybějící viditelné zvýraznění odkazů v navigaci při fokusu klávesnicí a najetí myší | Kontrola ovládání klávesnicí (Tab) | `c8f29ac` | 2.4.7 / 2.3.3 |
 
 ## Test media rules
 
