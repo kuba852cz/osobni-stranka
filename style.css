@@ -4,7 +4,7 @@
   --card-bg: rgba(255, 255, 255, 0.88);
   --text: #1a202c;
   --text-muted: #4a5568;
-  --link: #0b57d0;
+  --link: #e11d48;
   --border: #cbd5e1;
   --accent: #0b57d0;
   --shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
@@ -262,7 +262,7 @@ body{
   footer a {
     text-decoration: underline;
     text-underline-offset: 0.2em;
-  }
+  }git switch -c feature/barvy-a
 }
 
 
