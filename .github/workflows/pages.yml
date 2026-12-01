@@ -1,7 +1,5 @@
 name: Nasazení na GitHub Pages
 
-name: Nasazení na GitHub Pages
-
 on:
   push:
     branches: [main]
